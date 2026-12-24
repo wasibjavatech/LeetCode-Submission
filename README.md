@@ -16,11 +16,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/1089-duplicate-zeros) |
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/1089-duplicate-zeros) |
 ## Sorting
