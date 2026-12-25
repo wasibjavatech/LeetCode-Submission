@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/1089-duplicate-zeros) |
@@ -45,9 +46,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0509-fibonacci-number](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0509-fibonacci-number) |
+## String
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
