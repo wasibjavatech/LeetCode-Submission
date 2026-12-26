@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0010-regular-expression-matching) |
 | [0231-power-of-two](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0342-power-of-four) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0010-regular-expression-matching) |
 | [0509-fibonacci-number](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0010-regular-expression-matching) |
 ## Manacher
 |  |
 | ------- |
