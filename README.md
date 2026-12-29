@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](./0026-remove-duplicates-from-sorted-array) |
 | [0977-squares-of-a-sorted-array](./0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](./1089-duplicate-zeros) |
@@ -33,12 +34,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](./0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](./0026-remove-duplicates-from-sorted-array) |
 | [0977-squares-of-a-sorted-array](./0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](./1089-duplicate-zeros) |
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0015-3sum) |
 | [0977-squares-of-a-sorted-array](./0977-squares-of-a-sorted-array) |
 ## Bit Manipulation
 |  |
