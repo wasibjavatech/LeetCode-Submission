@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](./0002-add-two-numbers) |
-| [0024-swap-nodes-in-pairs](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0024-swap-nodes-in-pairs) |
+| [0024-swap-nodes-in-pairs](./0024-swap-nodes-in-pairs) |
 ## Math
 |  |
 | ------- |
@@ -20,7 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](./0002-add-two-numbers) |
 | [0010-regular-expression-matching](./0010-regular-expression-matching) |
-| [0024-swap-nodes-in-pairs](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0024-swap-nodes-in-pairs) |
+| [0024-swap-nodes-in-pairs](./0024-swap-nodes-in-pairs) |
 | [0231-power-of-two](./0231-power-of-two) |
 | [0326-power-of-three](./0326-power-of-three) |
 | [0342-power-of-four](./0342-power-of-four) |
@@ -28,23 +28,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
-| [0015-3sum](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0015-3sum) |
+| [0015-3sum](./0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](./0026-remove-duplicates-from-sorted-array) |
-| [0039-combination-sum](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0039-combination-sum) |
+| [0039-combination-sum](./0039-combination-sum) |
+| [0053-maximum-subarray](./0053-maximum-subarray) |
 | [0977-squares-of-a-sorted-array](./0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](./1089-duplicate-zeros) |
+| [1295-find-numbers-with-even-number-of-digits](./1295-find-numbers-with-even-number-of-digits) |
 ## Two Pointers
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](./0005-longest-palindromic-substring) |
-| [0015-3sum](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0015-3sum) |
+| [0015-3sum](./0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](./0026-remove-duplicates-from-sorted-array) |
 | [0977-squares-of-a-sorted-array](./0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](./1089-duplicate-zeros) |
 ## Sorting
 |  |
 | ------- |
-| [0015-3sum](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0015-3sum) |
+| [0015-3sum](./0015-3sum) |
 | [0977-squares-of-a-sorted-array](./0977-squares-of-a-sorted-array) |
 ## Bit Manipulation
 |  |
@@ -81,5 +83,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](./0017-letter-combinations-of-a-phone-number) |
-| [0039-combination-sum](https://github.com/wasibjavatech/LeetCode-Submission/tree/master/0039-combination-sum) |
+| [0039-combination-sum](./0039-combination-sum) |
 <!---LeetCode Topics End-->
